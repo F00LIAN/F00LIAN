@@ -1,107 +1,220 @@
-# Hi, I'm Julian Sotelo  
-## Data, Mobile Platforms, and Cloud Security Engineer
+<div align="center">
 
-Engineer focused on building **AI-driven mobile platforms, scalable data systems, and secure cloud infrastructure**.  
+# Julian Sotelo
 
-I specialize in **production ML pipelines, vector search recommendation systems, distributed mobile applications, and Linux/cloud security engineering** across Azure, GCP, and hybrid environments.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00C2A8&center=true&vCenter=true&width=720&lines=Cloud+infrastructure+that+stays+up.;AI+that+ships+to+production.;Security+that+assumes+breach.;Apps+people+actually+open." alt="Cloud infrastructure that stays up. AI that ships to production. Security that assumes breach. Apps people actually open." />
 
+**Cloud Infrastructure · AI/ML · Security Engineer**
+*with app-dev chops and a soft spot for the edge*
 
-<h2> 📱 Featured Production Platforms </h2>
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-### EateryAI — AI Nutrition & Meal Recommendation Platform
-- [EateryAI Mobile App Showcase](https://github.com/F00LIAN/eatery-mobile-app-showcase)
-
-### Schneider Electric - Feedback Recorder Business Development App
-- [SE Bizdev App](https://github.com/F00LIAN/se_bizdev_app)
-
-### Traba - AI Tailored Job Search with HR Connections
-- [Traba Frontend](https://github.com/F00LIAN/traba-frontend)
-- [Traba Backend](https://github.com/F00LIAN/traba-api)
---- 
-
-<h2>🧑🏼‍🔬 Data Science & Machine Learning</h2>
-
-### Geospatial Investment Analysis & Real Time Data Streamlit Dashboarding
-- Option Pricing & Volatility Dashboard
-
-- Consulting Client Experience and Discovery
-  - [Region Intelligence Lancaster Land Feasibility Analysis](https://drive.google.com/file/d/1fQdWs5vOd7e91-xgVRszChxEUqSJC94o/view?usp=drive_link)
-  - [Land Pricing/Acquisition Dashboard](https://github.com/F00LIAN/nhs_data_frontend/tree/main)
-
-### Forecasting Systems
-- <b>**Aviation Weather and Stock Market Forecasting**</b>
-  - [End to End Aviation METAR Forecasting Project](https://github.com/F00LIAN/Aviation-METAR-Forecasting)
-  - [Stock Market Deep Learning Forecaster with RNNs](https://github.com/F00LIAN/stockForecaster)
-
-### NLP & Vector Search Recommendation Systems
-- <b>**NLP Recommendation Systems with Embedded Vector Search**</b>
-  - [Recipe Recommendation System](https://github.com/F00LIAN/Recipe-Recommender-System)
-  - [EateryAI Restaurant Meal Recommendation System](https://github.com/F00LIAN/Recipe-Recommender-System)
-
-### Analytics & Research Projects 
-- <b>**Data Analysis and Research with Python**</b>
-  - [Cincinatti Reds 2024 Hackathon Challenge](https://github.com/F00LIAN/Reds_Pitching_Hackathon_Team_Mendoza_Line)
- 
----
-
-<h2>📊 Data Analysis Projects (R / SPSS)</h2>
-
-- <b>**R Projects**</b>
-  - [Auto Manufacturer Customer Segmentation Using Clustering](https://github.com/F00LIAN/Auto-Manufacturer-Customer-Segmentation-With-R)
-  - [Regression Analysis on Real Estate Transactions](https://github.com/F00LIAN/Real-Estate-Regression-Analysis-Using-R)
-  - [Visualizing Various Time Series Data](https://github.com/F00LIAN/Visualizing-Data-With-R)
-  - [Delta Airlines Text Cleaning and Sentiment Analysis](https://github.com/F00LIAN/Delta-Airlines-Text-Analysis-With-R)
-- <b>**SPSS Projects**</b>
-  - [Cardiovascular Unknown Drug Classification](https://github.com/F00LIAN/Cardiovascular-Drug-Classification-With-SPSS)
+</div>
 
 ---
 
-<h2>👨‍💻 IT, Cloud & Cybersecurity Engineering</h2>
+## `$ whoami`
 
-### Linux Automation & DevOps
-- [Systemd Service Setup Project #1: Automated System Updates](https://github.com/F00LIAN/raspberrypi-systemd-automation-setup)
-- [Systemd Service Setup Project #2: Automated API Calling](https://github.com/F00LIAN/raspberrypi-streamlined-api-calls)
-- [Systemd Service Setup Project #3: Automated Database Updates](https://github.com/F00LIAN/raspberrypi-wrapping-up-systemd-service)
+```text
+julian@control-plane:~$ whoami
+julian-sotelo  # cloud, ML & security engineer, plus full-stack app builder
 
-### Azure Infrastructure & Security
-- [Configuring On-premises Active Directory within Azure VMs](https://github.com/F00LIAN/configure-ad)
-- [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/F00LIAN/azure-network-protocols)
+julian@control-plane:~$ cat focus.conf
+primary    = ["IaaS", "AI/ML", "Security"]
+sub_layer  = "edge"            # unattended nodes, containers, telemetry
+ships      = ["mobile apps", "APIs", "dashboards", "demos that survive live customers"]
+mindset    = "assume breach, automate everything, measure the result"
+```
 
-### Security Operations Center Simulation
-- [Microsoft Sentinel HomeLab SOC Honeypot](https://github.com/F00LIAN/honeypot-microsoft-sentinel)
-
-### Help Desk & Enterprise IT Systems
-- [osTicket: Prerequisites and Installation](https://github.com/F00LIAN/osticket-prereqs)
-- [osTicket: Post-Installation Configuration](https://github.com/F00LIAN/osticket-post-install-config)
-- [osTicket: Ticket Lifecycle Examples](https://github.com/F00LIAN/osticket-ticket-lifecycle)
+I build **production ML pipelines, vector-search recommenders, secure cloud infrastructure and the apps on top of them**, across Azure, GCP, AWS and hybrid setups. By day I put this in front of customers as a sales engineer at Schneider Electric. By night it's repos.
 
 ---
 
-<h2>👷🏻‍♂️ Software Engineering Work:</h2>
+## 🗺️ How I think: four planes, one edge
 
-### EateryAI Restaurant B2B AI CRM
-- [EateryAI Restaurant B2B CRM](https://github.com/F00LIAN/nhs_data_extraction) 
+I split every system into planes. **Edge isn't a separate world. It's the far end of the infrastructure plane**, where the same cloud, container and security rules apply to a box in a closet instead of a VM in a region.
 
-### Web Crawlers/Scrapers
-- [Newhomesource Residential Development Price Crawler](https://github.com/F00LIAN/nhs_data_extraction)
-- [Fastfoodnutrition.org Web Crawler](https://github.com/F00LIAN/food_nutrition_org_scraper)
+```mermaid
+flowchart TB
+    subgraph SEC["🛡️ Security plane: assume breach"]
+        direction LR
+        S1["Microsoft Sentinel honeypot SOC"]
+        S2["NSGs and protocol inspection"]
+        S3["Active Directory identity"]
+    end
+    subgraph INFRA["☁️ Infrastructure plane: IaaS"]
+        direction LR
+        A["Azure VMs and Docker"]
+        G["GCP and hybrid"]
+        subgraph EDGE["🛰️ Edge sub-layer"]
+            P["Raspberry Pi nodes with systemd automation"]
+        end
+    end
+    subgraph AI["🧠 Intelligence plane: AI/ML"]
+        direction LR
+        M1["Vector-search recommenders"]
+        M2["Forecasting and RNNs"]
+        M3["NLP pipelines"]
+    end
+    subgraph APP["📱 Experience plane: apps"]
+        direction LR
+        X1["React Native mobile"]
+        X2["APIs and CRM"]
+    end
+    SEC --- INFRA
+    INFRA --> AI --> APP
+```
 
 ---
 
-<h2>🏆 Prior Work Experience Achievements:</h2>
+## ☁️ Plane 1: Infrastructure (IaaS)
 
-- <b>Best UC Irvine Capstone Visualizations Award 2023: <a href="https://youtu.be/oKuI605eEZc">Tableau Video</a></b>
-- <b>Orange County Business Journal ML News Recognition for Octane OC: <a href="https://www.ocbj.com/oc-homepage/ai-program-predicts-capital-raising-success/">News Article</b>
+Spinning up real machines, wiring them together, and making them behave without me watching.
 
-<h2>✅ Certifications and Diplomas:</h2>
+| Project | What it shows |
+|---|---|
+| [Active Directory on Azure VMs](https://github.com/F00LIAN/configure-ad) | On-premises-style Active Directory built inside Azure virtual machines: domain, identity and the plumbing underneath |
+| [NSGs and network protocols](https://github.com/F00LIAN/azure-network-protocols) | Network Security Groups in Azure plus hands-on inspection of the protocols crossing them |
+| **Docker demo environments on Azure** *(field work, private)* | Docker containers configured on Azure VM instances, accessed over key-based login, so a live customer demo runs on real data |
 
-- <b>MS in Business Analytics UCI Degree: <a href="https://drive.google.com/file/d/11Hx3tvXvxoibctzkTfcIotJyLH2Br4jB/view?usp=drive_link">Credential Link</a></b>
-- <b>BS in Management CSUF Degree: <a href="https://drive.google.com/file/d/1NDzGqtUum1jNkH5u3Zr6XHSNVOOs1G_x/view?usp=sharing">Credential Link</a></b>
-- <b>Course Careers Information Technology Course: <a href="https://drive.google.com/file/d/1KvoX-IVTI57I1z8oMuC7pKlJ9rcLBCcH/view?usp=drive_link">Credential Link</a></b>
-- <b>Data Science Process Alliance (DSPA): <a href="https://courses.datascience-pm.com/evidence-page/?bg=4703&eid=592&uid=467">Credential Link</a></b>
+### 🛰️ Sub-layer: Edge
 
-<h2>🤳Connect with me:</h2>
+A node nobody is watching has to patch itself, phone home and write down what it saw. These three Raspberry Pi repos are that loop, built piece by piece with `systemd`:
 
-[<img align="left" alt="Josh | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+| Edge pattern | Repo |
+|---|---|
+| **Self-maintaining node**: automated system updates | [raspberrypi-systemd-automation-setup](https://github.com/F00LIAN/raspberrypi-systemd-automation-setup) |
+| **Telemetry intake**: scheduled, automated API calls | [raspberrypi-streamlined-api-calls](https://github.com/F00LIAN/raspberrypi-streamlined-api-calls) |
+| **Local persistence**: automated database updates | [raspberrypi-wrapping-up-systemd-service](https://github.com/F00LIAN/raspberrypi-wrapping-up-systemd-service) |
 
-[linkedin]: https://www.linkedin.com/in/julian-sotelo-553252173/
+<details>
+<summary><b>🚧 On the bench (planned, not shipped yet)</b></summary>
+
+- Edge AI inference node: a containerized model on a Pi, publishing results over MQTT
+- Compose vs. lightweight Kubernetes (k3s) on the same hardware, with notes on when each wins
+- Fleet rollout simulation: staged updates across many virtual nodes with rollback
+
+</details>
+
+---
+
+## 🧠 Plane 2: Intelligence (AI/ML)
+
+Models that leave the notebook: recommenders, forecasters and data products people actually use.
+
+**Recommendation and NLP**
+
+| Project | What it is |
+|---|---|
+| [EateryAI mobile app showcase](https://github.com/F00LIAN/eatery-mobile-app-showcase) | AI nutrition and meal recommendation platform, in production as a mobile app |
+| [Recipe Recommender System](https://github.com/F00LIAN/Recipe-Recommender-System) | NLP recommender built on embedded vector search |
+| [EateryAI restaurant meal recommender](https://github.com/F00LIAN/Recipe-Recommender-System) | Vector-search recommendations applied to restaurant menus |
+| [Traba: AI-tailored job search](https://github.com/F00LIAN/traba-frontend) ([API](https://github.com/F00LIAN/traba-api)) | Matches job seekers to roles and connects them with HR contacts |
+
+**Forecasting and data products**
+
+| Project | What it is |
+|---|---|
+| [Aviation METAR forecasting](https://github.com/F00LIAN/Aviation-METAR-Forecasting) | End-to-end weather forecasting project built on aviation METAR data |
+| [Stock market forecaster (RNNs)](https://github.com/F00LIAN/stockForecaster) | Deep-learning time-series forecasting with recurrent networks |
+| [Land pricing and acquisition dashboard](https://github.com/F00LIAN/nhs_data_frontend/tree/main) | Residential land pricing data turned into a decision dashboard |
+| [Lancaster land feasibility analysis](https://drive.google.com/file/d/1fQdWs5vOd7e91-xgVRszChxEUqSJC94o/view?usp=drive_link) | Geospatial investment analysis from a real consulting engagement at Region Intelligence |
+| Option pricing and volatility dashboard | Real-time Streamlit dashboard |
+| [Cincinnati Reds 2024 hackathon](https://github.com/F00LIAN/Reds_Pitching_Hackathon_Team_Mendoza_Line) | Pitching analytics, built with Team Mendoza Line |
+
+---
+
+## 🛡️ Plane 3: Security
+
+Security isn't a layer I add at the end. It's the plane that touches all the others.
+
+| Project | What it shows |
+|---|---|
+| [Microsoft Sentinel HomeLab SOC honeypot](https://github.com/F00LIAN/honeypot-microsoft-sentinel) | A deliberately exposed machine feeding a cloud SIEM, so you can watch real attack traffic and build detection around it |
+| [NSGs and protocol inspection](https://github.com/F00LIAN/azure-network-protocols) | Controlling what's allowed through, and verifying it at the packet level |
+| [Active Directory in Azure](https://github.com/F00LIAN/configure-ad) | Identity, the control that most breaches eventually come back to |
+
+---
+
+## 📱 Plane 4: Experience (app development)
+
+The part where infrastructure and models become something a person can tap.
+
+| Project | What it is |
+|---|---|
+| [EateryAI mobile app](https://github.com/F00LIAN/eatery-mobile-app-showcase) | React Native app, from recommendation backend to the screen in your hand |
+| [Schneider Electric: SE BizDev feedback recorder](https://github.com/F00LIAN/se_bizdev_app) | Feedback recorder app for business development in the field |
+| [Traba frontend](https://github.com/F00LIAN/traba-frontend) and [backend](https://github.com/F00LIAN/traba-api) | Full-stack job-matching product |
+| [EateryAI restaurant B2B CRM](https://github.com/F00LIAN/nhs_data_extraction) | CRM for restaurant partners |
+| [Newhomesource price crawler](https://github.com/F00LIAN/nhs_data_extraction) and [food nutrition scraper](https://github.com/F00LIAN/food_nutrition_org_scraper) | Data-acquisition crawlers that feed the pipelines above |
+
+---
+
+## 📜 Release notes (career)
+
+```text
+v1.0  Octane Venture Capital
+      ML that predicts capital-raising success. Covered by the Orange County Business Journal.
+      Live demo that helped close six enterprise clients.
+
+v2.0  Region Intelligence AI
+      Data solutions consulting: geospatial land feasibility, pricing and acquisition dashboards.
+
+v3.0  Schneider Electric
+      Sales engineer. Docker demo environments on Azure, 150+ technical presentations,
+      200+ pre-sales engagements. Shipped internal tooling for the field team.
+```
+
+---
+
+## 🏆 Recognition
+
+- **Best Capstone Visualization, UC Irvine 2023:** [Tableau video](https://youtu.be/oKuI605eEZc)
+- **Orange County Business Journal:** [ML news recognition for Octane OC](https://www.ocbj.com/oc-homepage/ai-program-predicts-capital-raising-success/)
+
+## ✅ Credentials
+
+- **M.S. Business Analytics, UC Irvine:** [credential](https://drive.google.com/file/d/11Hx3tvXvxoibctzkTfcIotJyLH2Br4jB/view?usp=drive_link)
+- **B.S., Cal State:** [credential](https://drive.google.com/file/d/1NDzGqtUum1jNkH5u3Zr6XHSNVOOs1G_x/view?usp=sharing)
+- **Course Careers, Information Technology:** [credential](https://drive.google.com/file/d/1KvoX-IVTI57I1z8oMuC7pKlJ9rcLBCcH/view?usp=drive_link)
+- **Data Science Process Alliance (DSPA):** [credential](https://courses.datascience-pm.com/evidence-page/?bg=4703&eid=592&uid=467)
+
+---
+
+<details>
+<summary><b>🗄️ Archive: analytics, R/SPSS and IT help desk</b></summary>
+
+**R projects**
+- [Auto manufacturer customer segmentation (clustering)](https://github.com/F00LIAN/Auto-Manufacturer-Customer-Segmentation-With-R)
+- [Regression analysis on real estate transactions](https://github.com/F00LIAN/Real-Estate-Regression-Analysis-Using-R)
+- [Visualizing time series data](https://github.com/F00LIAN/Visualizing-Data-With-R)
+- [Delta Airlines text cleaning and sentiment analysis](https://github.com/F00LIAN/Delta-Airlines-Text-Analysis-With-R)
+
+**SPSS**
+- [Cardiovascular unknown drug classification](https://github.com/F00LIAN/Cardiovascular-Drug-Classification-With-SPSS)
+
+**Help desk and ITSM (osTicket)**
+- [Prerequisites and installation](https://github.com/F00LIAN/osticket-prereqs)
+- [Post-installation configuration](https://github.com/F00LIAN/osticket-post-install-config)
+- [Ticket lifecycle examples](https://github.com/F00LIAN/osticket-ticket-lifecycle)
+
+</details>
+
+---
+
+<div align="center">
+
+### 📡 Building at the edge of cloud, AI and security? Say hi.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Julian_Sotelo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julian-sotelo-553252173/)
+
+</div>
+
