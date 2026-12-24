@@ -43,34 +43,47 @@ I build **production ML pipelines, vector-search recommenders, secure cloud infr
 I split every system into planes. **Edge isn't a separate world. It's the far end of the infrastructure plane**, where the same cloud, container and security rules apply to a box in a closet instead of a VM in a region.
 
 ```mermaid
-flowchart TB
-    subgraph SEC["🛡️ Security plane: assume breach"]
-        direction LR
+flowchart LR
+    subgraph SEC["🛡️ Security plane<br/>assume breach"]
+        direction TB
         S1["Microsoft Sentinel honeypot SOC"]
         S2["NSGs and protocol inspection"]
         S3["Active Directory identity"]
     end
-    subgraph INFRA["☁️ Infrastructure plane: IaaS"]
-        direction LR
+    subgraph INFRA["☁️ Infrastructure plane<br/>IaaS"]
+        direction TB
         A["Azure VMs and Docker"]
         G["GCP and hybrid"]
         subgraph EDGE["🛰️ Edge sub-layer"]
-            P["Raspberry Pi nodes with systemd automation"]
+            direction TB
+            P["Raspberry Pi nodes<br/>systemd automation"]
         end
     end
-    subgraph AI["🧠 Intelligence plane: AI/ML"]
-        direction LR
-        M1["Vector-search recommenders"]
-        M2["Forecasting and RNNs"]
-        M3["NLP pipelines"]
+    subgraph AI["🧠 Intelligence plane<br/>AI/ML"]
+        direction TB
+        FND["Foundations: train/test split,<br/>cross-validation, bias-variance,<br/>evaluation metrics"]
+        subgraph SUP["Supervised"]
+            direction TB
+            C["Classification<br/>cardiovascular drug classifier"]
+            R["Regression<br/>real estate transactions"]
+        end
+        subgraph UNS["Unsupervised"]
+            direction TB
+            K["Clustering<br/>customer segmentation"]
+        end
+        subgraph SEQ["Sequence and language"]
+            direction TB
+            F["Forecasting<br/>METAR and RNNs"]
+            N["NLP<br/>sentiment and embeddings"]
+            V["Vector-search recommenders"]
+        end
     end
-    subgraph APP["📱 Experience plane: apps"]
-        direction LR
+    subgraph APP["📱 Experience plane<br/>apps"]
+        direction TB
         X1["React Native mobile"]
         X2["APIs and CRM"]
     end
-    SEC --- INFRA
-    INFRA --> AI --> APP
+    SEC --> INFRA --> AI --> APP
 ```
 
 ---
