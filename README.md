@@ -22,8 +22,11 @@
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-7B2FF7?style=for-the-badge)
 
 </div>
-
 ---
+
+<div align="center">
+<img src="assets/stats.svg" width="100%" alt="Sample data: data analyzed, token usage and GitHub shipping" />
+</div>
 
 ## `$ whoami`
 
