@@ -57,7 +57,7 @@ I build **production ML pipelines, vector-search recommenders, secure cloud infr
  
 | Role | Organization |
 |---|---|
-| **Residential Sales Engineer** | Schneider Electric |
+| **Sales Engineer** | Schneider Electric |
 | **Data Solutions Consultant** | Region Intelligence AI |
 | **Data Science Intern** | Octane Venture Capital |
  
